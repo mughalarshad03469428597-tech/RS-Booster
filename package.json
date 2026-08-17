@@ -1,0 +1,19 @@
+{
+  "name": "paksquad-gaming-services",
+  "version": "1.0.0",
+  "description": "PakSquad gaming boosting services, hand-leveled accounts, and fast gold delivery.",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "esbuild server.ts --bundle --platform=node --format=cjs --packages=external --outfile=dist/server.cjs",
+    "start": "node dist/server.cjs"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.0",
+    "dotenv": "^17.4.2",
+    "esbuild": "^0.25.0",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.3",
+    "tsx": "^4.19.3"
+  }
+}

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PakSquad owner control panel — manage theme, icons and site settings.">
+  <title>Owner Control — PakSquad</title>
+  <link rel="icon" type="image/png" href="../assets/icon/favicon-64.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body data-page="owner">
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="../index.html">
+        <span class="logo"><img src="../assets/icon/paksquad-icon.png" alt="PakSquad logo"></span>
+        <span>PakSquad<small>Owner Control</small></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../pages/accounts.html">Accounts</a></li>
+        <li><a href="../pages/calculator.html">Calculator</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn btn-sm" onclick="window.open('../index.html','_blank','noopener')" style="background:#10b981; color:#ffffff; font-weight:700; border:none; box-shadow:0 0 10px rgba(16,185,129,0.4)">
+          👁️ View Site as Owner
+        </button>
+        <a class="btn btn-ghost btn-sm" href="../index.html" target="_blank" rel="noopener">View Site</a>
+        <button class="btn btn-ghost btn-sm" id="logout">Logout</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Login view -->
+    <section class="section" id="login-view">
+      <div class="container" style="max-width:460px">
+        <div class="card auth-card" style="margin:30px auto;padding:32px">
+          <div style="text-align:center;margin-bottom:18px">
+            <img src="../assets/icon/paksquad-icon.png" alt="PakSquad logo" style="width:74px;height:74px;margin:0 auto 10px">
+            <h2>Owner Control</h2>
+            <p class="sub">Restricted area. Enter your owner credentials to continue.</p>
+          </div>
+          <form id="owner-login" onsubmit="return false">
+            <div class="form-group">
+              <label for="owner-user">Username</label>
+              <input type="text" id="owner-user" placeholder="Owner username" autocomplete="off">
+            </div>
+            <div class="form-group">
+              <label for="owner-pass">Password</label>
+              <input type="password" id="owner-pass" placeholder="Owner password" autocomplete="off">
+            </div>
+            <p class="hidden" id="owner-login-err" style="color:var(--danger);font-size:.85rem;margin:6px 0 12px">Incorrect username or password.</p>
+            <button class="btn btn-primary btn-lg" style="width:100%" data-owner-login>Login</button>
+          </form>
+          <p class="auth-note">This panel controls the live theme, icons and site settings.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel view -->
+    <section class="section hidden" id="panel-view">
+      <div class="container">
+        <div class="owner-head">
+          <div>
+            <span class="eyebrow">Owner dashboard</span>
+            <h1>Control Panel</h1>
+            <p>Changes save instantly and apply across the whole site.</p>
+          </div>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <button class="btn btn-sm" onclick="window.open('../index.html','_blank','noopener')" style="background:#10b981; color:#ffffff; font-weight:700; border:none; padding:10px 16px;">
+              👁️ View Site as Owner
+            </button>
+            <button class="btn btn-danger btn-sm" id="logout-all">Reset Everything</button>
+          </div>
+        </div>
+
+        <div class="owner-tabs">
+          <button class="owner-tab active" id="theme-tab">Theme</button>
+          <button class="owner-tab" id="icons-tab">Icons</button>
+          <button class="owner-tab" id="site-tab">Site</button>
+          <button class="owner-tab" id="pricing-tab">Pricing</button>
+          <button class="owner-tab" id="prices-tab">Prices</button>
+          <button class="owner-tab" id="members-tab">Members</button>
+          <button class="owner-tab" id="orders-tab">Orders</button>
+          <button class="owner-tab" id="staff-tab">Staff</button>
+          <button class="owner-tab" id="logo-tab">Logo</button>
+        </div>
+
+        <!-- Theme pane -->
+        <div class="owner-pane" id="pane-theme">
+          <div class="card owner-card">
+            <h3>Color presets</h3>
+            <div class="preset-bar" id="preset-bar"></div>
+          </div>
+
+          <div class="card owner-card">
+            <h3>Colors</h3>
+            <div class="color-grid">
+              <div class="color-item"><label>Accent</label><input type="color" id="t-accent"></div>
+              <div class="color-item"><label>Accent strong</label><input type="color" id="t-accentStrong"></div>
+              <div class="color-item"><label>Gold</label><input type="color" id="t-gold"></div>
+              <div class="color-item"><label>Gold soft</label><input type="color" id="t-goldSoft"></div>
+              <div class="color-item"><label>Background</label><input type="color" id="t-bg"></div>
+              <div class="color-item"><label>Bg soft</label><input type="color" id="t-bgSoft"></div>
+              <div class="color-item"><label>Card</label><input type="color" id="t-bgCard"></div>
+              <div class="color-item"><label>Card hover</label><input type="color" id="t-bgCardHover"></div>
+              <div class="color-item"><label>Border</label><input type="color" id="t-border"></div>
+              <div class="color-item"><label>Border soft</label><input type="color" id="t-borderSoft"></div>
+              <div class="color-item"><label>Text</label><input type="color" id="t-text"></div>
+              <div class="color-item"><label>Muted text</label><input type="color" id="t-textMuted"></div>
+            </div>
+          </div>
+
+          <div class="card owner-card">
+            <h3>Shape &amp; font</h3>
+            <div class="form-group">
+              <label for="t-radius">Corner radius: <b id="radius-val">14px</b></label>
+              <input type="range" id="t-radius" min="0" max="28" step="1">
+            </div>
+            <div class="form-group">
+              <label for="t-font">Font</label>
+              <select id="t-font">
+                <option value='"Inter", "Segoe UI", system-ui, sans-serif'>Inter (default)</option>
+                <option value='"Outfit", system-ui, sans-serif'>Outfit</option>
+                <option value='"Rajdhani", system-ui, sans-serif'>Rajdhani</option>
+                <option value='"Cinzel Decorative", serif'>Cinzel Decorative</option>
+                <option value='"Georgia", serif'>Georgia</option>
+                <option value='"Courier New", monospace'>Monospace</option>
+              </select>
+            </div>
+            <div class="owner-row" style="gap:10px">
+              <button class="btn btn-ghost" id="theme-reset">Reset theme to default</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Icons pane -->
+        <div class="owner-pane hidden" id="pane-icons">
+          <div class="card owner-card">
+            <div class="owner-row" style="justify-content:space-between;margin-bottom:14px">
+              <div>
+                <h3>Skill icons</h3>
+                <p class="text-muted">Upload custom PNG/JPG icons per skill. They apply across product cards and the skill directory.</p>
+              </div>
+              <button class="btn btn-ghost btn-sm" id="icons-reset">Reset all icons</button>
+            </div>
+            <div class="icon-list" id="icon-list"></div>
+          </div>
+        </div>
+
+        <!-- Site pane -->
+        <div class="owner-pane hidden" id="pane-site">
+          <div class="card owner-card" style="max-width:620px">
+            <h3>Site settings</h3>
+            <div class="form-group">
+              <label for="s-name">Site name</label>
+              <input type="text" id="s-name" placeholder="PakSquad">
+            </div>
+            <div class="form-group">
+              <label for="s-tagline">Tagline</label>
+              <input type="text" id="s-tagline" placeholder="Game Services">
+            </div>
+            <div class="form-group">
+              <label for="s-announcement">Announcement bar (HTML allowed)</label>
+              <input type="text" id="s-announcement" placeholder="🎉 Grand launch! Use code SQUAD35…">
+            </div>
+            <div class="form-group">
+              <label for="s-announcementColor">Announcement background color</label>
+              <input type="color" id="s-announcementColor">
+            </div>
+            <div class="form-group">
+              <label for="s-announcementPos">Announcement position</label>
+              <select id="s-announcementPos">
+                <option value="top">Top of page (above header)</option>
+                <option value="header">Inside header</option>
+                <option value="bottom">Bottom of page</option>
+                <option value="none">Hidden</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="s-promoCode">Promo code</label>
+              <input type="text" id="s-promoCode" placeholder="SQUAD35">
+            </div>
+            <div class="form-group">
+              <label for="s-promoPct">Promo discount %</label>
+              <input type="number" id="s-promoPct" min="0" max="100">
+            </div>
+            <div class="form-group">
+              <label for="s-discord">Discord invite link</label>
+              <input type="text" id="s-discord" placeholder="https://discord.gg/...">
+            </div>
+            <div class="owner-row" style="gap:10px">
+              <button class="btn btn-primary" id="site-save">Save &amp; apply</button>
+              <button class="btn btn-ghost" id="site-reset">Reset to default</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pricing pane -->
+        <div class="owner-pane hidden" id="pane-pricing">
+          <div class="card owner-card">
+            <div class="owner-row" style="justify-content:space-between;margin-bottom:14px">
+              <div>
+                <h3>Pricing engine</h3>
+                <p class="text-muted">Per-1K XP rates per level bracket, account multipliers and global discount. The Skill Calculator and direct orders use these live.</p>
+              </div>
+              <button class="btn btn-ghost btn-sm" id="pricing-reset">Reset pricing</button>
+            </div>
+
+            <div class="price-grid">
+              <div class="card owner-subcard">
+                <h3>Account multipliers</h3>
+                <div class="form-group">
+                  <label for="p-mult-Main">Main</label>
+                  <input type="number" id="p-mult-Main" min="0.5" max="5" step="0.1" value="1">
+                </div>
+                <div class="form-group">
+                  <label for="p-mult-Ironman">Ironman</label>
+                  <input type="number" id="p-mult-Ironman" min="0.5" max="5" step="0.1" value="1.2">
+                </div>
+                <div class="form-group">
+                  <label for="p-mult-HCIM">HCIM</label>
+                  <input type="number" id="p-mult-HCIM" min="0.5" max="5" step="0.1" value="1.5">
+                </div>
+              </div>
+              <div class="card owner-subcard">
+                <h3>Store discount</h3>
+                <div class="form-group">
+                  <label for="p-discount">Discount on all skill orders %</label>
+                  <input type="number" id="p-discount" min="0" max="90" step="1" value="0">
+                </div>
+                <p class="text-muted" style="font-size:.85rem">Applied after the account multiplier.</p>
+              </div>
+            </div>
+
+            <h3 style="margin-top:20px">Skills — per-1K XP rates</h3>
+            <div class="price-skill-list" id="pricing-list"></div>
+
+            <div class="owner-row" style="gap:10px;margin-top:18px">
+              <button class="btn btn-primary" id="pricing-save">Save &amp; apply</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prices pane -->
+        <div class="owner-pane hidden" id="pane-prices">
+          <div class="card owner-card">
+            <div class="owner-row" style="justify-content:space-between;margin-bottom:14px">
+              <div>
+                <h3>Product prices</h3>
+                <p class="text-muted">Edit any price on the site. Changes save instantly and apply for every visitor.</p>
+              </div>
+              <button class="btn btn-ghost btn-sm" id="prices-reset">Reset all prices</button>
+            </div>
+            <div class="price-overrides-list" id="prices-list"></div>
+          </div>
+        </div>
+
+        <!-- Members pane -->
+        <div class="owner-pane hidden" id="pane-members">
+          <div class="card owner-card">
+            <div class="owner-row" style="justify-content:space-between;margin-bottom:14px">
+              <div>
+                <h3>Members</h3>
+                <p class="text-muted">Everyone who signed in via Discord, plus what they did on the site — orders, listings and activity.</p>
+              </div>
+              <button class="btn btn-ghost btn-sm" id="members-refresh">Refresh</button>
+            </div>
+            <div id="members-list"></div>
+          </div>
+        </div>
+
+        <!-- Orders pane -->
+        <div class="owner-pane hidden" id="pane-orders">
+          <div class="card owner-card">
+            <div class="owner-row" style="justify-content:space-between;margin-bottom:14px">
+              <div>
+                <h3>Orders</h3>
+                <p class="text-muted">Every order placed on the site. Refund cancelled / uncompleted orders — the USDT goes straight back into the member's wallet. Refunded orders are excluded from re-refund.</p>
+              </div>
+              <div style="display:flex; gap:8px; align-items:center">
+                <button class="btn btn-ghost btn-sm" id="orders-refresh">Refresh</button>
+                <button class="btn btn-danger btn-sm" id="orders-clear">Clear Order History</button>
+              </div>
+            </div>
+            <div id="orders-list"></div>
+          </div>
+        </div>
+
+        <!-- Staff pane -->
+        <div class="owner-pane hidden" id="pane-staff">
+          <div class="card owner-card">
+            <div class="owner-row" style="justify-content:space-between;margin-bottom:14px">
+              <div>
+                <h3>Staff</h3>
+                <p class="text-muted">Promote members to staff so they can reply to customer chat messages. Enter the member's username to promote or demote them.</p>
+              </div>
+              <button class="btn btn-ghost btn-sm" id="staff-refresh">Refresh</button>
+            </div>
+            <div class="form-group" style="max-width:420px;margin-bottom:16px">
+              <label for="staff-username">Username</label>
+              <input type="text" id="staff-username" placeholder="member username">
+            </div>
+            <div class="owner-row" style="gap:10px;margin-bottom:20px">
+              <button class="btn btn-primary" id="staff-promote">Promote to Staff</button>
+              <button class="btn btn-ghost" id="staff-demote">Remove from Staff</button>
+            </div>
+            <div id="staff-list"></div>
+          </div>
+        </div>
+
+        <!-- Logo pane -->
+        <div class="owner-pane hidden" id="pane-logo">
+          <div class="card owner-card" style="max-width:620px">
+            <h3>Site logo</h3>
+            <p class="text-muted">Upload a PNG/JPG/SVG logo. It replaces the brand logo in the header/footer and the favicon site-wide.</p>
+            <div class="logo-manager">
+              <div class="logo-preview" id="logo-preview">
+                <img src="../assets/icon/paksquad-icon.png" alt="Current logo">
+              </div>
+              <div class="form-group">
+                <label for="logo-file">Choose an image</label>
+                <input type="file" id="logo-file" accept="image/png,image/jpeg,image/svg+xml,image/webp">
+              </div>
+              <div class="owner-row" style="gap:10px">
+                <button class="btn btn-primary" id="logo-apply">Apply logo</button>
+                <button class="btn btn-ghost" id="logo-remove">Remove custom logo</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html"><span class="logo"><img src="../assets/icon/paksquad-icon.png" alt="PakSquad logo"></span><span>PakSquad</span></a>
+        <p>Your premium destination for secure, fast and reliable digital gaming assets and services — run by real players.</p>
+      </div>
+      <div>
+        <h4>Marketplace</h4>
+        <ul>
+          <li><a href="accounts.html">Premium Accounts</a></li>
+          <li><a href="gold.html">Buy &amp; Sell Gold</a></li>
+          <li><a href="services.html">Boosting Services</a></li>
+          <li><a href="quests.html">Quest Completion</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Owner</h4>
+        <ul>
+          <li><a href="owner.html">Control Panel</a></li>
+          <li><a href="../index.html">View Site</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="refunds.html">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2025 PakSquad. All rights reserved.</span>
+        <span>
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="refunds.html">Refunds</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/osrs-xp.js"></script>
+  <script src="../js/skills-data.js"></script>
+  <script src="../js/owner-settings.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/owner-panel.js"></script>
+</body>
+</html>

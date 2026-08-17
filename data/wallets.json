@@ -1,0 +1,186 @@
+[
+  {
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "balance": 7.170000000000073,
+    "totalSpent": 931.5799999999999,
+    "transactions": [
+      {
+        "id": "txn-1786876720763-cthu",
+        "type": "credit",
+        "amount": 0.75,
+        "desc": "Refund for order ord-1786876704251-dhi3 (pending)",
+        "at": "2026-08-16T10:38:40.763Z"
+      },
+      {
+        "id": "txn-1786876704252-lito",
+        "type": "spend",
+        "amount": 0.75,
+        "desc": "Order ord-1786876704251-dhi3",
+        "at": "2026-08-16T10:38:24.252Z"
+      },
+      {
+        "id": "txn-1786876532883-2ymn",
+        "type": "deduct",
+        "amount": 1,
+        "desc": "undo verify",
+        "at": "2026-08-16T10:35:32.883Z"
+      },
+      {
+        "id": "txn-1786876527968-hglk",
+        "type": "credit",
+        "amount": 1,
+        "desc": "verify",
+        "at": "2026-08-16T10:35:27.968Z"
+      },
+      {
+        "id": "txn-1786875396215-u1vh",
+        "type": "spend",
+        "amount": 2.75,
+        "desc": "Order ord-1786875396214-nsms",
+        "at": "2026-08-16T10:16:36.215Z"
+      },
+      {
+        "id": "txn-1786868582136-t9ne",
+        "type": "deduct",
+        "amount": 3070,
+        "desc": "Removed via /remove credits by usman_kings",
+        "at": "2026-08-16T08:23:02.136Z"
+      },
+      {
+        "id": "txn-1786762915138-0yot",
+        "type": "credit",
+        "amount": 4000,
+        "desc": "Added via /ad credit by usman_kings",
+        "at": "2026-08-15T03:01:55.138Z"
+      },
+      {
+        "id": "txn-1786762795225-uf7a",
+        "type": "credit",
+        "amount": 2,
+        "desc": "test from bot",
+        "at": "2026-08-15T02:59:55.225Z"
+      },
+      {
+        "id": "txn-1786756217236-wzr7",
+        "type": "credit",
+        "amount": 1,
+        "desc": "Refund for order ord-1786693876340-qjua (pending)",
+        "at": "2026-08-15T01:10:17.236Z"
+      },
+      {
+        "id": "txn-1786756211780-aktp",
+        "type": "credit",
+        "amount": 5,
+        "desc": "Credit added by owner",
+        "at": "2026-08-15T01:10:11.780Z"
+      },
+      {
+        "id": "txn-1786693876340-sile",
+        "type": "spend",
+        "amount": 1,
+        "desc": "Order ord-1786693876340-qjua",
+        "at": "2026-08-14T07:51:16.340Z"
+      },
+      {
+        "id": "txn-1786680879583-fcuk",
+        "type": "spend",
+        "amount": 25,
+        "desc": "Order ord-1786680879583-74l0",
+        "at": "2026-08-14T04:14:39.583Z"
+      },
+      {
+        "id": "txn-1786680732011-bl0a",
+        "type": "spend",
+        "amount": 500,
+        "desc": "Order ord-1786680732011-91c7",
+        "at": "2026-08-14T04:12:12.011Z"
+      },
+      {
+        "id": "txn-1786679129047-rfeq",
+        "type": "spend",
+        "amount": 25,
+        "desc": "Order ord-1786679129046-mu6z",
+        "at": "2026-08-14T03:45:29.047Z"
+      },
+      {
+        "id": "txn-1786679055315-e6nf",
+        "type": "spend",
+        "amount": 250,
+        "desc": "Order ord-1786679055315-z8k3",
+        "at": "2026-08-14T03:44:15.315Z"
+      },
+      {
+        "id": "txn-1786678153253-rjk9",
+        "type": "spend",
+        "amount": 5,
+        "desc": "Order ord-1786678153252-71fp",
+        "at": "2026-08-14T03:29:13.253Z"
+      },
+      {
+        "id": "txn-1786585422594-owrc",
+        "type": "spend",
+        "amount": 117.08,
+        "desc": "Order ord-1786585422594-l242",
+        "at": "2026-08-13T01:43:42.594Z"
+      },
+      {
+        "id": "txn-1786584354715-foe9",
+        "type": "spend",
+        "amount": 5,
+        "desc": "Order ord-1786584354715-56gu",
+        "at": "2026-08-13T01:25:54.715Z"
+      }
+    ]
+  },
+  {
+    "userId": "u_1786798787949_lyr75i",
+    "name": "just_i_king",
+    "balance": 5050,
+    "totalSpent": 45,
+    "transactions": [
+      {
+        "id": "txn-1786868439691-hpur",
+        "type": "credit",
+        "amount": 20,
+        "desc": "test restore",
+        "at": "2026-08-16T08:20:39.691Z"
+      },
+      {
+        "id": "txn-1786868431823-e4rf",
+        "type": "deduct",
+        "amount": 20,
+        "desc": "test deduction",
+        "at": "2026-08-16T08:20:31.823Z"
+      },
+      {
+        "id": "txn-1786868431807-z2s5",
+        "type": "credit",
+        "amount": 50,
+        "desc": "test top-up",
+        "at": "2026-08-16T08:20:31.807Z"
+      },
+      {
+        "id": "txn-1786798901208-agfg",
+        "type": "credit",
+        "amount": 45,
+        "desc": "Refund for order ord-1786798873267-98jj (pending)",
+        "at": "2026-08-15T13:01:41.208Z"
+      },
+      {
+        "id": "txn-1786798873267-joks",
+        "type": "spend",
+        "amount": 45,
+        "desc": "Order ord-1786798873267-98jj",
+        "at": "2026-08-15T13:01:13.267Z"
+      },
+      {
+        "id": "txn-1786798843484-693s",
+        "type": "credit",
+        "amount": 5000,
+        "desc": "Added via /ad credit by just_i_king",
+        "at": "2026-08-15T13:00:43.484Z"
+      }
+    ]
+  }
+]

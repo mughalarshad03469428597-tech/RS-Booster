@@ -1,0 +1,39 @@
+{
+  "theme": {
+    "accent": "#32cd99",
+    "accentStrong": "#7fd2b8",
+    "gold": "#f59e0b",
+    "goldSoft": "#fbbf24",
+    "bg": "#0a0f1e",
+    "bgSoft": "#0f1730",
+    "bgCard": "#131c38",
+    "bgCardHover": "#182348",
+    "border": "#1f2c52",
+    "borderSoft": "#28365f",
+    "text": "#eef2ff",
+    "textMuted": "#9aa8cf",
+    "accentGlow": "rgba(16,185,129,0.35)",
+    "radius": 14,
+    "font": "\"Inter\", \"Segoe UI\", system-ui, sans-serif"
+  },
+  "site": {
+    "name": "PakSquad",
+    "tagline": "Game Services",
+    "announcement": "🎉 Grand launch! Use code <code>SQUAD35</code> for 35% off your first order.",
+    "announcementColor": "#FF3838",
+    "announcementPos": "top",
+    "promoCode": "SQUAD35",
+    "promoPct": 35,
+    "discord": "https://discord.gg/qyzCZ3tN9R",
+    "logo": null
+  },
+  "prices": {
+    "svc-ba": 10
+  },
+  "sections": {
+    "section.hero": {
+      "h": 720,
+      "w": 2000
+    }
+  }
+}

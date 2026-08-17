@@ -1,0 +1,117 @@
+{
+  "category": "Firecapes / Infernal / Quiver",
+  "categories": [
+    {
+      "id": "svc-inf",
+      "name": "Mains (Infernal Cape)",
+      "tag": "Firecapes / Infernal",
+      "icon": "https://oldschool.runescape.wiki/images/Infernal_cape_detail.png",
+      "options": [
+        {
+          "id": "inf-tbow",
+          "name": "Twisted Bow (Tbow)",
+          "price": 42.00,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Infernal_cape_detail.png",
+          "detail": "Infernal Cape using Twisted Bow on a main account."
+        },
+        {
+          "id": "inf-bowfa",
+          "name": "Bow of Faerdhinen (Bowfa)",
+          "price": 60.00,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Infernal_cape_detail.png",
+          "detail": "Infernal Cape using Bow of Faerdhinen on a main account."
+        },
+        {
+          "id": "inf-acb",
+          "name": "Armadyl Crossbow (ACB)",
+          "price": 70.00,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Infernal_cape_detail.png",
+          "detail": "Infernal Cape using Armadyl Crossbow on a main account."
+        },
+        {
+          "id": "inf-rcb",
+          "name": "Rune Crossbow (RCB)",
+          "price": 125.00,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Infernal_cape_detail.png",
+          "detail": "Infernal Cape using Rune Crossbow on a main account."
+        },
+        {
+          "id": "inf-slayer",
+          "name": "Slayer Task (Max Gear)",
+          "price": 37.00,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Infernal_cape_detail.png",
+          "detail": "Infernal Cape on a Slayer task using max gear for reduced difficulty."
+        }
+      ]
+    },
+    {
+      "id": "svc-fc",
+      "name": "Firecape Rigour And 70+ Defence",
+      "tag": "Firecapes / Infernal",
+      "icon": "https://oldschool.runescape.wiki/images/Fire_cape_detail.png",
+      "options": [
+        {
+          "id": "fc-90r",
+          "name": "90+ Range",
+          "price": 2.40,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Fire_cape_detail.png",
+          "detail": "Fire Cape for accounts with 90+ Ranged."
+        },
+        {
+          "id": "fc-80r",
+          "name": "80+ Range",
+          "price": 2.90,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Fire_cape_detail.png",
+          "detail": "Fire Cape for accounts with 80+ Ranged."
+        },
+        {
+          "id": "fc-75r",
+          "name": "75+ Range",
+          "price": 3.30,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Fire_cape_detail.png",
+          "detail": "Fire Cape for accounts with 75+ Ranged."
+        }
+      ]
+    },
+    {
+      "id": "svc-quiv",
+      "name": "Dizana's Quiver",
+      "tag": "Firecapes / Infernal",
+      "icon": "https://oldschool.runescape.wiki/images/Dizana%27s_quiver_detail.png",
+      "options": [
+        {
+          "id": "quiv-main",
+          "name": "Main",
+          "price": 28.00,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Dizana%27s_quiver_detail.png",
+          "detail": "Dizana's Quiver on a maxed or near-maxed main account."
+        },
+        {
+          "id": "quiv-zerker",
+          "name": "Zerker",
+          "price": 70.00,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Dizana%27s_quiver_detail.png",
+          "detail": "Dizana's Quiver on a berserker pure build."
+        },
+        {
+          "id": "quiv-pure",
+          "name": "Pure",
+          "price": 99.00,
+          "unit": "per KC",
+          "icon": "https://oldschool.runescape.wiki/images/Dizana%27s_quiver_detail.png",
+          "detail": "Dizana's Quiver on a pure build with restricted defence."
+        }
+      ]
+    }
+  ]
+}

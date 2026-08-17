@@ -1,0 +1,6 @@
+{
+  "name": "PakSquad",
+  "description": "PakSquad — gaming boosting services, hand-leveled accounts, and fast gold delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

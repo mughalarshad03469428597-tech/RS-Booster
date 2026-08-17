@@ -1,0 +1,50 @@
+[
+  {
+    "id": "acc-1786502390656-08k5",
+    "rsn": "the omar",
+    "name": "the omar",
+    "price": 29,
+    "sellerId": "u_1786466648736_wlsbmv",
+    "sellerName": "usman_kings",
+    "sellerDiscord": "usman_kings",
+    "questCape": true,
+    "qp": null,
+    "diaryCape": true,
+    "diaryDetail": "",
+    "kits": "bouty kits",
+    "untradeables": "fire cae",
+    "jagex": false,
+    "visible": false,
+    "images": [
+      "/data/uploads/listing_1786502390643_0.png",
+      "/data/uploads/listing_1786502390645_1.png",
+      "/data/uploads/listing_1786502390646_2.png",
+      "/data/uploads/listing_1786502390652_3.jpg"
+    ],
+    "createdAt": "2026-08-12T02:39:50.656Z"
+  },
+  {
+    "id": "acc-1786502088982-zgcq",
+    "rsn": "The omar",
+    "name": "The omar",
+    "price": 53,
+    "sellerId": "u_1786466648736_wlsbmv",
+    "sellerName": "usman_kings",
+    "sellerDiscord": "usman_kings",
+    "questCape": true,
+    "qp": null,
+    "diaryCape": true,
+    "diaryDetail": "",
+    "kits": "bouty kits",
+    "untradeables": "infernal and firecape",
+    "jagex": false,
+    "visible": false,
+    "images": [
+      "/data/uploads/listing_1786502088946_0.png",
+      "/data/uploads/listing_1786502088963_1.png",
+      "/data/uploads/listing_1786502088972_2.png",
+      "/data/uploads/listing_1786502088976_3.png"
+    ],
+    "createdAt": "2026-08-12T02:34:48.983Z"
+  }
+]

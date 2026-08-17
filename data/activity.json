@@ -1,0 +1,402 @@
+[
+  {
+    "id": "act-1786876720763-jpax",
+    "userId": null,
+    "name": "PakMember",
+    "action": "refund",
+    "detail": "Refunded $0.75 for order ord-1786876704251-dhi3 to usman_kings",
+    "at": "2026-08-16T10:38:40.763Z"
+  },
+  {
+    "id": "act-1786876704252-zey5",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $0.75",
+    "at": "2026-08-16T10:38:24.252Z"
+  },
+  {
+    "id": "act-1786876532883-cgjo",
+    "userId": null,
+    "name": "PakMember",
+    "action": "credit",
+    "detail": "Removed $1.00 credit from usman_kings",
+    "at": "2026-08-16T10:35:32.883Z"
+  },
+  {
+    "id": "act-1786876527969-5lr0",
+    "userId": null,
+    "name": "PakMember",
+    "action": "credit",
+    "detail": "Added $1.00 credit to usman_kings",
+    "at": "2026-08-16T10:35:27.969Z"
+  },
+  {
+    "id": "act-1786875396215-chm1",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $2.75",
+    "at": "2026-08-16T10:16:36.215Z"
+  },
+  {
+    "id": "act-1786875383295-zu1f",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "login",
+    "detail": "Signed in via Discord",
+    "at": "2026-08-16T10:16:23.296Z"
+  },
+  {
+    "id": "act-1786868582136-f7as",
+    "userId": null,
+    "name": "PakMember",
+    "action": "credit",
+    "detail": "Removed $3070.00 credit from usman_kings",
+    "at": "2026-08-16T08:23:02.136Z"
+  },
+  {
+    "id": "act-1786868439691-rbyy",
+    "userId": null,
+    "name": "PakMember",
+    "action": "credit",
+    "detail": "Added $20.00 credit to just_i_king",
+    "at": "2026-08-16T08:20:39.691Z"
+  },
+  {
+    "id": "act-1786868431823-lma4",
+    "userId": null,
+    "name": "PakMember",
+    "action": "credit",
+    "detail": "Removed $20.00 credit from just_i_king",
+    "at": "2026-08-16T08:20:31.823Z"
+  },
+  {
+    "id": "act-1786868431807-vfl5",
+    "userId": null,
+    "name": "PakMember",
+    "action": "credit",
+    "detail": "Added $50.00 credit to just_i_king",
+    "at": "2026-08-16T08:20:31.807Z"
+  },
+  {
+    "id": "act-1786867701718-mi4s",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "chat",
+    "detail": "Replied to customer u_1786798787949_lyr75i",
+    "at": "2026-08-16T08:08:21.718Z"
+  },
+  {
+    "id": "act-1786867692665-57w2",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "chat",
+    "detail": "Replied to customer u_1786466648736_wlsbmv",
+    "at": "2026-08-16T08:08:12.665Z"
+  },
+  {
+    "id": "act-1786867146348-goyz",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "chat",
+    "detail": "Replied to customer u_1786798787949_lyr75i",
+    "at": "2026-08-16T07:59:06.348Z"
+  },
+  {
+    "id": "act-1786866633003-adbb",
+    "userId": null,
+    "name": "PakMember",
+    "action": "staff",
+    "detail": "Promoted usman_kings to staff",
+    "at": "2026-08-16T07:50:33.003Z"
+  },
+  {
+    "id": "act-1786866590963-jpg8",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "chat",
+    "detail": "Sent a message to staff",
+    "at": "2026-08-16T07:49:50.963Z"
+  },
+  {
+    "id": "act-1786866585274-jr9n",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "chat",
+    "detail": "Sent a message to staff",
+    "at": "2026-08-16T07:49:45.274Z"
+  },
+  {
+    "id": "act-1786866558267-m05t",
+    "userId": null,
+    "name": "PakMember",
+    "action": "staff",
+    "detail": "Removed usman_kings from staff",
+    "at": "2026-08-16T07:49:18.267Z"
+  },
+  {
+    "id": "act-1786866523003-axdt",
+    "userId": "u_1786798787949_lyr75i",
+    "name": "just_i_king",
+    "action": "chat",
+    "detail": "Sent a message to staff",
+    "at": "2026-08-16T07:48:43.003Z"
+  },
+  {
+    "id": "act-1786798901208-vtrc",
+    "userId": null,
+    "name": "PakMember",
+    "action": "refund",
+    "detail": "Refunded $45.00 for order ord-1786798873267-98jj to just_i_king",
+    "at": "2026-08-15T13:01:41.208Z"
+  },
+  {
+    "id": "act-1786798873267-3cuq",
+    "userId": "u_1786798787949_lyr75i",
+    "name": "just_i_king",
+    "action": "order",
+    "detail": "Placed an order worth $45.00",
+    "at": "2026-08-15T13:01:13.267Z"
+  },
+  {
+    "id": "act-1786798843484-vm1z",
+    "userId": null,
+    "name": "PakMember",
+    "action": "credit",
+    "detail": "Added $5000.00 credit to just_i_king",
+    "at": "2026-08-15T13:00:43.484Z"
+  },
+  {
+    "id": "act-1786798787951-7lr2",
+    "userId": "u_1786798787949_lyr75i",
+    "name": "just_i_king",
+    "action": "login",
+    "detail": "Signed in via Discord",
+    "at": "2026-08-15T12:59:47.951Z"
+  },
+  {
+    "id": "act-1786771306381-4phe",
+    "userId": null,
+    "name": "PakMember",
+    "action": "staff",
+    "detail": "Promoted usman_kings to staff",
+    "at": "2026-08-15T05:21:46.381Z"
+  },
+  {
+    "id": "act-1786771183205-u9go",
+    "userId": null,
+    "name": "PakMember",
+    "action": "staff",
+    "detail": "Removed usman_kings from staff",
+    "at": "2026-08-15T05:19:43.205Z"
+  },
+  {
+    "id": "act-1786771183175-9u3y",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "chat",
+    "detail": "Replied to customer u_1786466648736_wlsbmv",
+    "at": "2026-08-15T05:19:43.175Z"
+  },
+  {
+    "id": "act-1786771183155-ilr6",
+    "userId": null,
+    "name": "PakMember",
+    "action": "staff",
+    "detail": "Promoted usman_kings to staff",
+    "at": "2026-08-15T05:19:43.155Z"
+  },
+  {
+    "id": "act-1786771183127-5o2r",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "chat",
+    "detail": "Sent a message to staff",
+    "at": "2026-08-15T05:19:43.127Z"
+  },
+  {
+    "id": "act-1786770938654-2oqd",
+    "userId": null,
+    "name": "PakMember",
+    "action": "staff",
+    "detail": "Removed usman_kings from staff",
+    "at": "2026-08-15T05:15:38.654Z"
+  },
+  {
+    "id": "act-1786770938631-8lkt",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "chat",
+    "detail": "Replied to customer u_1786466648736_wlsbmv",
+    "at": "2026-08-15T05:15:38.631Z"
+  },
+  {
+    "id": "act-1786770938598-2ax3",
+    "userId": null,
+    "name": "PakMember",
+    "action": "staff",
+    "detail": "Promoted usman_kings to staff",
+    "at": "2026-08-15T05:15:38.598Z"
+  },
+  {
+    "id": "act-1786770938575-6hds",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "chat",
+    "detail": "Sent a message to staff",
+    "at": "2026-08-15T05:15:38.575Z"
+  },
+  {
+    "id": "act-1786765324716-8t9y",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "history",
+    "detail": "Cleared their own order history",
+    "at": "2026-08-15T03:42:04.716Z"
+  },
+  {
+    "id": "act-1786762915138-nsh4",
+    "userId": null,
+    "name": "PakMember",
+    "action": "credit",
+    "detail": "Added $4000.00 credit to usman_kings",
+    "at": "2026-08-15T03:01:55.138Z"
+  },
+  {
+    "id": "act-1786762795225-p38y",
+    "userId": null,
+    "name": "PakMember",
+    "action": "credit",
+    "detail": "Added $2.00 credit to usman_kings",
+    "at": "2026-08-15T02:59:55.225Z"
+  },
+  {
+    "id": "act-1786756217236-rejz",
+    "userId": null,
+    "name": "PakMember",
+    "action": "refund",
+    "detail": "Refunded $1.00 for order ord-1786693876340-qjua to usman_kings",
+    "at": "2026-08-15T01:10:17.236Z"
+  },
+  {
+    "id": "act-1786756211780-88af",
+    "userId": null,
+    "name": "PakMember",
+    "action": "credit",
+    "detail": "Added $5.00 credit to usman_kings",
+    "at": "2026-08-15T01:10:11.780Z"
+  },
+  {
+    "id": "act-1786693876340-6933",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $1.00",
+    "at": "2026-08-14T07:51:16.340Z"
+  },
+  {
+    "id": "act-1786680879583-s21w",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $25.00",
+    "at": "2026-08-14T04:14:39.583Z"
+  },
+  {
+    "id": "act-1786680732011-1u6c",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $500.00",
+    "at": "2026-08-14T04:12:12.011Z"
+  },
+  {
+    "id": "act-1786679129047-ehm2",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $25.00",
+    "at": "2026-08-14T03:45:29.047Z"
+  },
+  {
+    "id": "act-1786679055315-e1sr",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $250.00",
+    "at": "2026-08-14T03:44:15.315Z"
+  },
+  {
+    "id": "act-1786678153253-73ge",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $5.00",
+    "at": "2026-08-14T03:29:13.253Z"
+  },
+  {
+    "id": "act-1786585422594-s55w",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $117.08",
+    "at": "2026-08-13T01:43:42.594Z"
+  },
+  {
+    "id": "act-1786585147248-u3g6",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $100.00",
+    "at": "2026-08-13T01:39:07.248Z"
+  },
+  {
+    "id": "act-1786585147168-qplr",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $50.00",
+    "at": "2026-08-13T01:39:07.168Z"
+  },
+  {
+    "id": "act-1786585147080-ijea",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $10.00",
+    "at": "2026-08-13T01:39:07.080Z"
+  },
+  {
+    "id": "act-1786584354715-q3qp",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $5.00",
+    "at": "2026-08-13T01:25:54.715Z"
+  },
+  {
+    "id": "act-1786584326381-n08h",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "order",
+    "detail": "Placed an order worth $25.00",
+    "at": "2026-08-13T01:25:26.381Z"
+  },
+  {
+    "id": "act-1786513099674-5jsu",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "login",
+    "detail": "Signed in via Discord",
+    "at": "2026-08-12T05:38:19.674Z"
+  },
+  {
+    "id": "act-1786513084593-e0cu",
+    "userId": "u_1786466648736_wlsbmv",
+    "name": "usman_kings",
+    "action": "login",
+    "detail": "Signed in via Discord",
+    "at": "2026-08-12T05:38:04.593Z"
+  }
+]

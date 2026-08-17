@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OSRS skill calculator with live XP math, training methods and powerleveling ordering — PakSquad.">
+  <title>OSRS Skill Calculator — PakSquad</title>
+  <link rel="icon" type="image/png" href="../assets/icon/favicon-64.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/calculator.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body data-page="calculator">
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="../index.html">
+        <span class="logo"><img src="../assets/icon/paksquad-icon.png" alt="PakSquad logo"></span>
+        <span>PakSquad</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="accounts.html">Accounts</a></li>
+        <li><a href="gold.html">Gold</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="quests.html">Quests</a></li>
+        <li><a href="calculator.html" class="active">Calculator</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="user-chip" id="user-chip" style="display:none">Login</button>
+        <button class="cart-btn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="badge" id="cart-count" style="display:none">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="calc-main">
+    <div class="container">
+      <div class="calc-head">
+        <span class="calc-eyebrow">OSRS powerleveling</span>
+        <h1>Skill <span class="neon-green">Calculator</span> &amp; <span class="neon-pink">Ordering</span></h1>
+        <p>Pick a skill, set your levels, and get the exact XP and price instantly. Level 1 = 0 XP, Level 99 = 13,034,431 XP — the real OSRS formula.</p>
+      </div>
+
+      <div class="calc-shell">
+        <!-- Left: skill grid -->
+        <aside class="skill-panel">
+          <div class="skill-panel-head">
+            <h3>Select Skill</h3>
+            <span id="skill-count"></span>
+          </div>
+          <div class="skill-grid" id="calc-skills"></div>
+        </aside>
+
+        <!-- Right: controls -->
+        <section class="calc-panel">
+          <div class="mode-tabs" id="mode-tabs" role="tablist">
+            <button class="mode-tab active" data-mode="Main">Main</button>
+            <button class="mode-tab" data-mode="Ironman">Ironman</button>
+            <button class="mode-tab" data-mode="HCIM">HCIM</button>
+          </div>
+
+          <div class="calc-columns">
+            <div class="calc-box start-box">
+              <div class="box-head">
+                <span class="box-title">Start</span>
+                <div class="lvxp-toggle" data-side="start">
+                  <button class="lvxp active" data-type="lvl">LV</button>
+                  <button class="lvxp" data-type="xp">XP</button>
+                </div>
+              </div>
+              <div class="ring-wrap">
+                <svg class="ring" viewBox="0 0 180 180">
+                  <circle class="ring-bg" cx="90" cy="90" r="78"></circle>
+                  <circle class="ring-fg ring-green" cx="90" cy="90" r="78" id="ring-start"></circle>
+                </svg>
+                <div class="ring-center">
+                  <b id="ring-start-val">1</b>
+                  <span>LV</span>
+                </div>
+              </div>
+              <input type="range" class="calc-slider" id="slider-start" min="1" max="98" value="1">
+              <div class="box-input">
+                <input type="number" id="input-start" value="1" min="1" max="98">
+                <span class="unit" id="start-unit">LV</span>
+              </div>
+            </div>
+
+            <div class="calc-box end-box">
+              <div class="box-head">
+                <span class="box-title">End</span>
+                <div class="lvxp-toggle" data-side="end">
+                  <button class="lvxp active" data-type="lvl">LV</button>
+                  <button class="lvxp" data-type="xp">XP</button>
+                </div>
+              </div>
+              <div class="ring-wrap">
+                <svg class="ring" viewBox="0 0 180 180">
+                  <circle class="ring-bg" cx="90" cy="90" r="78"></circle>
+                  <circle class="ring-fg ring-pink" cx="90" cy="90" r="78" id="ring-end"></circle>
+                </svg>
+                <div class="ring-center">
+                  <b id="ring-end-val">99</b>
+                  <span>LV</span>
+                </div>
+              </div>
+              <input type="range" class="calc-slider" id="slider-end" min="2" max="99" value="99">
+              <div class="box-input">
+                <input type="number" id="input-end" value="99" min="2" max="99">
+                <span class="unit" id="end-unit">LV</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-bar">
+            <span class="sum-item">Skill <b id="sum-skill">Attack</b></span>
+            <span class="sum-item">START XP <b id="sum-start">0</b></span>
+            <span class="sum-item neon-green">XP NEEDED <b id="sum-needed">13,034,431</b></span>
+            <span class="sum-item">END XP <b id="sum-end">13,034,431</b></span>
+            <span class="sum-item sum-price">Price <b id="sum-price">$62.57</b></span>
+          </div>
+
+          <div class="calc-actions">
+            <button class="btn-calc neon-green-btn" id="calc-btn">⚡ Calculate Training</button>
+            <button class="btn-calc neon-pink-btn" id="order-btn">🛒 Add to Cart / Order</button>
+          </div>
+
+          <div id="calc-results"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html"><span class="logo"><img src="../assets/icon/paksquad-icon.png" alt="PakSquad logo"></span><span>PakSquad</span></a>
+        <p>Your premium destination for secure, fast and reliable digital gaming assets and services — run by real players.</p>
+      </div>
+      <div>
+        <h4>Marketplace</h4>
+        <ul>
+          <li><a href="accounts.html">Premium Accounts</a></li>
+          <li><a href="gold.html">Buy &amp; Sell Gold</a></li>
+          <li><a href="services.html">Boosting Services</a></li>
+          <li><a href="quests.html">Quest Completion</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="#" data-copy-discord>Discord</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="refunds.html">Refund Policy</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2025 PakSquad. All rights reserved.</span>
+        <span>
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="refunds.html">Refunds</a>
+        </span>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <div class="container">
+        <strong>PakSquad</strong> is an independent third-party platform. Not affiliated with, endorsed by, or sponsored by any game developer or publisher. All game titles, characters, trademarks and logos are property of their respective owners. This site is not approved or endorsed by any trademark holder. In-game services are provided by human players in accordance with each game's rules.
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Shopping cart">
+    <div class="drawer-head">
+      <h3>🛒 Your Cart</h3>
+      <button class="drawer-close" data-close-drawer aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer-items" id="cart-items"></div>
+    <div class="drawer-foot">
+      <div class="cart-total"><span>Total</span><b id="cart-total">$0.00</b></div>
+      <button class="btn btn-gold btn-lg" style="width:100%" data-checkout>Checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal hidden" id="modal-auth">
+    <div class="modal-card auth-card">
+      <h2>Welcome to PakSquad 👋</h2>
+      <p class="sub">Sign in to check out and track your orders.</p>
+      <button class="btn btn-discord btn-lg discord-btn" data-discord-login>Continue with Discord</button>
+      <div class="divider">or</div>
+      <form onsubmit="return false">
+        <div class="form-group">
+          <label for="guest-name">Guest name</label>
+          <input type="text" id="guest-name" placeholder="e.g. PakMember">
+        </div>
+        <button class="btn btn-primary btn-lg" style="width:100%" data-guest-login>Continue as Guest</button>
+      </form>
+      <p class="auth-note">Demo storefront — no real account is created.</p>
+      <button class="btn btn-ghost btn-sm mt-2" data-close-modal style="width:100%">Close</button>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="modal-checkout">
+    <div class="modal-card">
+      <h2>Checkout</h2>
+      <p class="sub">You're seconds away from joining the squad.</p>
+      <div class="order-summary" id="order-summary"></div>
+      <form onsubmit="return false">
+        <div class="form-group">
+          <label for="co-name">Name</label>
+          <input type="text" id="co-name" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="co-email">Email</label>
+          <input type="email" id="co-email" placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="co-method">Delivery method</label>
+          <select id="co-method">
+            <option>In-game delivery</option>
+            <option>Account login (secure)</option>
+            <option>Discord handoff</option>
+          </select>
+        </div>
+        <button class="btn btn-gold btn-lg" style="width:100%" data-place-order>Place Order</button>
+      </form>
+      <button class="btn btn-ghost btn-sm mt-2" data-close-modal style="width:100%">Back</button>
+    </div>
+  </div>
+
+  <script src="../js/osrs-xp.js"></script>
+  <script src="../js/skills-data.js"></script>
+  <script src="../js/owner-settings.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/calculator.js"></script>
+</body>
+</html>
