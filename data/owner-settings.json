@@ -17,8 +17,8 @@
     "font": "\"Inter\", \"Segoe UI\", system-ui, sans-serif"
   },
   "site": {
-    "name": "PakSquad",
-    "tagline": "Game Services",
+    "name": "RS Booster",
+    "tagline": "RuneScape Booster",
     "announcement": "🎉 Grand launch! Use code <code>SQUAD35</code> for 35% off your first order.",
     "announcementColor": "#FF3838",
     "announcementPos": "top",
