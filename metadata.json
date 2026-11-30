@@ -1,5 +1,5 @@
 {
-  "name": "PakSquad",
+  "name": "RS Booster",
   "description": "RS Booster (RuneScape Booster) — RuneScape services, account progression, and gold delivery.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
