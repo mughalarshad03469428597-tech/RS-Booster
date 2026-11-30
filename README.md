@@ -38,8 +38,8 @@ Top-level JSON catalogs and JSX components remain at their current paths for com
 ## Setup
 
 ```bash
-git clone https://github.com/mughalarshad03469428597-tech/paksquad.git
-cd paksquad
+git clone https://github.com/mughalarshad03469428597-tech/RS-Booster.git
+cd RS-Booster
 npm ci
 ```
 
