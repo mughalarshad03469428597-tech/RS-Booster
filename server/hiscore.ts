@@ -64,7 +64,7 @@ hiscoreRouter.get("/hiscore", async (req, res) => {
     const url =
       "https://secure.runescape.com/m=hiscore_oldschool/index_lite.ws?player=" +
       encodeURIComponent(name);
-    const r = await fetch(url, { headers: { "User-Agent": "PakSquad/1.0" } });
+    const r = await fetch(url, { headers: { "User-Agent": "RS Booster/1.0" } });
     if (r.status === 404) return res.json({ found: false, name });
     if (!r.ok) return res.status(502).json({ error: "Hiscore service unavailable" });
     const text = await r.text();
