@@ -1,8 +1,8 @@
 /**
- * discord-members.ts — live PakSquad Discord member counts
+ * discord-members.ts — live RS Booster Discord member counts
  * --------------------------------------------------------------------
  * Fetches the real total member + online (presence) count from the
- * Discord Invite API so the "PakSquad • N Members" header badge shows
+ * Discord Invite API so the "RS Booster • N Members" header badge shows
  * live numbers instead of a hardcoded value.
  *
  * Route:
@@ -38,7 +38,7 @@ router.get("/discord/members", async (_req, res) => {
     }
     const j: any = await r.json();
     const data = {
-      guild: (j.guild && j.guild.name) || "PakSquad",
+      guild: (j.guild && j.guild.name) || "RS Booster",
       total: typeof j.approximate_member_count === "number" ? j.approximate_member_count : 0,
       online: typeof j.approximate_presence_count === "number" ? j.approximate_presence_count : 0,
     };
