@@ -1,7 +1,7 @@
 {
   "name": "paksquad-gaming-services",
   "version": "1.0.0",
-  "description": "PakSquad gaming boosting services, hand-leveled accounts, and fast gold delivery.",
+  "description": "RS Booster (RuneScape Booster) gaming services, account progression, and gold delivery.",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
